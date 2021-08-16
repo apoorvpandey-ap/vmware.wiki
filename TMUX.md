@@ -1,6 +1,15 @@
 **https://www.youtube.com/watch?v=f1Gqc3JWBBI**
 
 **## session management**
+| **tmux ls (or tmux list-sessions)** |
+| -- | ----- |
+| 1  | Notepad++ |
+| 2  | Java 8 |
+| 3  | Mysql 8.0 |
+| 4  | 7z |
+| 5  | Set path environment 7z, MySQL, Java |
+| 6  | Check 7z, MySQL, Java version |
+| 7  | Install Wildfly 2020 |
 
 **tmux ls (or tmux list-sessions)**
 **tmux new -s session-name**
